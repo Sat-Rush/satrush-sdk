@@ -1,0 +1,29 @@
+{
+  "name": "satrush-examples",
+  "version": "0.0.0",
+  "private": true,
+  "description": "SatRush examples to start from.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@10.33.2",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "miner": "tsx src/miner/main.ts",
+    "type-check": "tsc -p ."
+  },
+  "dependencies": {
+    "@satrush/client": "1.0.2",
+    "@solana-program/compute-budget": "0.16.0",
+    "@solana-program/token": "^0.14.0",
+    "@solana/kit": "^6.10.0",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@satrush/typescript-config": "1.0.0",
+    "@types/node": "26.0.1",
+    "tsx": "^4.19.3",
+    "typescript": "6.0.3"
+  }
+}

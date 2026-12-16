@@ -1,0 +1,18 @@
+packages:
+  - "packages/typescript/*"
+  - "examples/typescript"
+# The examples name the published client version, so their folder works when
+# copied out. Inside this repository that version resolves to the local source.
+linkWorkspacePackages: true
+minimumReleaseAge: 10080
+minimumReleaseAgeExclude:
+  - "@satrush/*"
+# One Codama version across both renderers: mixing node versions breaks
+# generation, and these are the ones the published clients were rendered with.
+overrides:
+  "@codama/errors": "1.8.0"
+  "@codama/fragments": "0.1.1"
+  "@codama/node-types": "1.8.0"
+  "@codama/nodes": "1.8.0"
+  "@codama/renderers-core": "1.3.9"
+  "@codama/visitors-core": "1.8.0"

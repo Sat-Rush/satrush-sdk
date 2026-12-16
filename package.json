@@ -1,0 +1,29 @@
+{
+  "name": "satrush-sdk",
+  "version": "0.0.0",
+  "private": true,
+  "description": "SatRush SDK packages and examples",
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "pnpm generate && pnpm -r run build",
+    "lint": "eslint \"*.mjs\" \"scripts/**/*.mjs\" \"packages/typescript/*/src/**/*.ts\" \"examples/typescript/src/**/*.ts\" && pnpm -r run type-check",
+    "lint:fix": "eslint --fix \"*.mjs\" \"scripts/**/*.mjs\" \"packages/typescript/*/src/**/*.ts\" \"examples/typescript/src/**/*.ts\"",
+    "test": "pnpm -r run test",
+    "generate": "node scripts/generate.mjs"
+  },
+  "devDependencies": {
+    "@codama/renderers-js": "2.3.0",
+    "@codama/renderers-rust": "3.1.0",
+    "@satrush/eslint-config": "1.0.0",
+    "@satrush/prettier-config": "1.0.0",
+    "codama": "1.8.0",
+    "eslint": "^10.6.0",
+    "prettier": "^3.3.3",
+    "typescript": "6.0.3"
+  },
+  "packageManager": "pnpm@10.33.2"
+}

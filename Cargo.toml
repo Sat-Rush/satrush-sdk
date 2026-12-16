@@ -1,0 +1,4 @@
+[workspace]
+members = ["packages/rust/*"]
+# Version 3 prefers dependency versions that work with the Rust in use.
+resolver = "3"
